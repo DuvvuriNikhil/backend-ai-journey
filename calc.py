@@ -5,4 +5,6 @@ def sub(x,y):
 def mul(x,y):
     pass
 def div(x,y):
-    pass
+    return x/y if y!=0 else 'not possible'
+
+
